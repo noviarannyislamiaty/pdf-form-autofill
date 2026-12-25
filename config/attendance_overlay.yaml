@@ -1,0 +1,9 @@
+# Overlay layout for the NON-fillable attendance letter.
+# x / y are PDF points from the top-left corner; y is the text baseline.
+template: ../templates/attendance_letter_plain.pdf
+slots:
+  recipient: {x: 145, y: 137, template: "{first_name} {last_name}", transforms: [collapse_spaces, title], max_width: 370}
+  letter_date: {x: 145, y: 167, column: Start, transforms: [{date: {out: "%d %B %Y"}}], max_width: 370}
+  course: {x: 145, y: 227, column: Course, max_width: 370}
+  attendance: {x: 145, y: 257, template: "{attendance} % of scheduled sessions", max_width: 370}
+  reference: {x: 145, y: 287, template: "ATT-{student_id}", font_size: 10, max_width: 370}

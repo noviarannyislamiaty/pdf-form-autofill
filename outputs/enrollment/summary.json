@@ -1,0 +1,28 @@
+{
+  "rows_considered": 60,
+  "skipped_by_filter": 0,
+  "filled": 48,
+  "rejected": 12,
+  "errors": 14,
+  "warnings": 2,
+  "issues_by_rule": {
+    "choice (error)": 2,
+    "field_width (warning)": 2,
+    "max_length (error)": 1,
+    "regex (error)": 2,
+    "required (error)": 3,
+    "transform (error)": 5,
+    "type (error)": 1
+  },
+  "issues_by_field": {
+    "consent_terms": 2,
+    "course": 1,
+    "date_of_birth": 2,
+    "delivery_mode": 1,
+    "email": 5,
+    "full_name": 2,
+    "is_adult": 2,
+    "phone": 1
+  },
+  "merged_pdf": "enrollment_merged.pdf"
+}

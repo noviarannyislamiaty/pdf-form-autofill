@@ -1,0 +1,312 @@
+[
+  {
+    "name": "student_id",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      40.0,
+      132.0,
+      150.0,
+      150.0
+    ],
+    "width": 110.0,
+    "height": 18.0,
+    "font_size": 10.0,
+    "max_len": 10,
+    "multiline": false,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 20,
+    "effective_max_len": 10
+  },
+  {
+    "name": "full_name",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      165.0,
+      132.0,
+      395.0,
+      150.0
+    ],
+    "width": 230.0,
+    "height": 18.0,
+    "font_size": 10.0,
+    "max_len": 40,
+    "multiline": false,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 43,
+    "effective_max_len": 40
+  },
+  {
+    "name": "date_of_birth",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      410.0,
+      132.0,
+      550.0,
+      150.0
+    ],
+    "width": 140.0,
+    "height": 18.0,
+    "font_size": 10.0,
+    "max_len": 10,
+    "multiline": false,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 26,
+    "effective_max_len": 10
+  },
+  {
+    "name": "email",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      40.0,
+      172.0,
+      310.0,
+      190.0
+    ],
+    "width": 270.0,
+    "height": 18.0,
+    "font_size": 10.0,
+    "max_len": 60,
+    "multiline": false,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 51,
+    "effective_max_len": 51
+  },
+  {
+    "name": "phone",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      325.0,
+      172.0,
+      550.0,
+      190.0
+    ],
+    "width": 225.0,
+    "height": 18.0,
+    "font_size": 10.0,
+    "max_len": 20,
+    "multiline": false,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 42,
+    "effective_max_len": 20
+  },
+  {
+    "name": "address",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      40.0,
+      216.0,
+      550.0,
+      260.0
+    ],
+    "width": 510.0,
+    "height": 44.0,
+    "font_size": 9.0,
+    "max_len": 200,
+    "multiline": true,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 324,
+    "effective_max_len": 200
+  },
+  {
+    "name": "course",
+    "type": "combo",
+    "page": 0,
+    "rect": [
+      40.0,
+      317.0,
+      270.0,
+      335.0
+    ],
+    "width": 230.0,
+    "height": 18.0,
+    "font_size": 10.0,
+    "max_len": null,
+    "multiline": false,
+    "options": [
+      "Python Foundations",
+      "Data Visualisation",
+      "SQL for Analysts",
+      "Spreadsheet Automation",
+      "Intro to Machine Learning"
+    ],
+    "on_state": null,
+    "visual_capacity": null,
+    "effective_max_len": null
+  },
+  {
+    "name": "start_date",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      285.0,
+      317.0,
+      415.0,
+      335.0
+    ],
+    "width": 130.0,
+    "height": 18.0,
+    "font_size": 10.0,
+    "max_len": 10,
+    "multiline": false,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 24,
+    "effective_max_len": 10
+  },
+  {
+    "name": "fee_due",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      430.0,
+      317.0,
+      550.0,
+      335.0
+    ],
+    "width": 120.0,
+    "height": 18.0,
+    "font_size": 10.0,
+    "max_len": 14,
+    "multiline": false,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 22,
+    "effective_max_len": 14
+  },
+  {
+    "name": "delivery_mode",
+    "type": "radio",
+    "page": 0,
+    "rect": [
+      40.0,
+      361.0,
+      52.0,
+      373.0
+    ],
+    "width": 12.0,
+    "height": 12.0,
+    "font_size": 0.0,
+    "max_len": null,
+    "multiline": false,
+    "options": [
+      "online",
+      "onsite",
+      "hybrid"
+    ],
+    "on_state": null,
+    "visual_capacity": null,
+    "effective_max_len": null
+  },
+  {
+    "name": "consent_terms",
+    "type": "checkbox",
+    "page": 0,
+    "rect": [
+      40.0,
+      417.0,
+      52.0,
+      429.0
+    ],
+    "width": 12.0,
+    "height": 12.0,
+    "font_size": 0.0,
+    "max_len": null,
+    "multiline": false,
+    "options": [],
+    "on_state": "Yes",
+    "visual_capacity": null,
+    "effective_max_len": null
+  },
+  {
+    "name": "consent_marketing",
+    "type": "checkbox",
+    "page": 0,
+    "rect": [
+      40.0,
+      437.0,
+      52.0,
+      449.0
+    ],
+    "width": 12.0,
+    "height": 12.0,
+    "font_size": 0.0,
+    "max_len": null,
+    "multiline": false,
+    "options": [],
+    "on_state": "Yes",
+    "visual_capacity": null,
+    "effective_max_len": null
+  },
+  {
+    "name": "needs_accessibility",
+    "type": "checkbox",
+    "page": 0,
+    "rect": [
+      40.0,
+      457.0,
+      52.0,
+      469.0
+    ],
+    "width": 12.0,
+    "height": 12.0,
+    "font_size": 0.0,
+    "max_len": null,
+    "multiline": false,
+    "options": [],
+    "on_state": "Yes",
+    "visual_capacity": null,
+    "effective_max_len": null
+  },
+  {
+    "name": "is_adult",
+    "type": "checkbox",
+    "page": 0,
+    "rect": [
+      40.0,
+      477.0,
+      52.0,
+      489.0
+    ],
+    "width": 12.0,
+    "height": 12.0,
+    "font_size": 0.0,
+    "max_len": null,
+    "multiline": false,
+    "options": [],
+    "on_state": "Yes",
+    "visual_capacity": null,
+    "effective_max_len": null
+  },
+  {
+    "name": "notes",
+    "type": "text",
+    "page": 0,
+    "rect": [
+      40.0,
+      528.0,
+      550.0,
+      590.0
+    ],
+    "width": 510.0,
+    "height": 62.0,
+    "font_size": 9.0,
+    "max_len": 400,
+    "multiline": true,
+    "options": [],
+    "on_state": null,
+    "visual_capacity": 540,
+    "effective_max_len": 400
+  }
+]

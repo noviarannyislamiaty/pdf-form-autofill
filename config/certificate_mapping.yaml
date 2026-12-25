@@ -1,0 +1,21 @@
+# Certificates only for students whose status is "completed"
+name: certificates
+template: ../templates/certificate.pdf
+key_column: Student ID
+where: "status == 'completed'"
+output_name: "certificate_{student_id}.pdf"
+flatten: true
+fields:
+  recipient_name:
+    template: "{first_name} {last_name}"
+    transforms: [collapse_spaces, title]
+    required: true
+  course_title: {column: Course, required: true}
+  completion_date:
+    column: Completion Date
+    transforms: [{date: {out: "%d %B %Y"}}]
+    required: true
+  hours: {column: Hours, transforms: [{number: {decimals: 0}}]}
+  certificate_no: {template: "SALT-2027-{student_id}"}
+  grade: {column: Final Grade, required: true}
+  signatory: {value: "Course Office"}

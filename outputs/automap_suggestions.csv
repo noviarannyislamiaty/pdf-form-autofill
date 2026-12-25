@@ -1,0 +1,16 @@
+pdf_field,suggested_column,score,confidence,hand_mapping,agrees
+student_id,Student ID,1.000,high,Student ID,True
+full_name,Last Name,0.667,low,(computed),
+date_of_birth,DOB,1.000,high,DOB,True
+email,E-mail Address,0.765,medium,E-mail Address,True
+phone,Mobile No,1.000,high,Mobile No,True
+address,Street Address,1.000,high,(computed),
+course,Course,1.000,high,Course,True
+start_date,Start,1.000,high,Start,True
+fee_due,Fee (USD),0.600,low,(computed),
+delivery_mode,Mode,1.000,high,Mode,True
+consent_terms,Terms Accepted,1.000,high,Terms Accepted,True
+consent_marketing,Marketing Opt-in,1.000,high,Marketing Opt-in,True
+needs_accessibility,Access Needs,1.000,high,Access Needs,True
+is_adult,,,,(computed),
+notes,Notes,1.000,high,Notes,True

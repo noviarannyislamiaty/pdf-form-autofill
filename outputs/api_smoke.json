@@ -1,0 +1,9 @@
+{
+  "valid_row_status": 200,
+  "valid_row_bytes": 16643,
+  "valid_row_content_type": "application/pdf",
+  "invalid_row_status": 422,
+  "invalid_row_rules": [
+    "regex"
+  ]
+}

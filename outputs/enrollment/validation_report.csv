@@ -1,0 +1,17 @@
+row_number,row_key,field,rule,severity,message,value
+4,S1004,email,regex,error,not a valid email address,amara.at.example.org
+6,S1006,full_name,required,error,value is required,
+9,S1009,delivery_mode,choice,error,"'carrier pigeon' is not one of ['online', 'onsite', 'hybrid']",carrier pigeon
+12,S1012,email,regex,error,not a valid email address,noor@@example
+15,S1015,phone,transform,error,"phone '555-12-345' has 8 digits, expected 10",
+18,S1018,consent_terms,required,error,box must be ticked,False
+20,S1020,email,required,error,value is required,
+23,S1023,date_of_birth,transform,error,unrecognised date '31/02/2001',
+23,S1023,is_adult,transform,error,unrecognised date '31/02/2001',
+28,S1028,course,choice,error,"'Advanced Basket Weaving' is not one of ['Python Foundations', 'Data Visualisation', 'SQL for Analysts', 'Spreadsheet Automation', 'Intro to Machine Learning']",Advanced Basket Weaving
+31,S1031,consent_terms,type,error,cannot read 'maybe' as yes/no,maybe
+37,S1037,full_name,max_length,error,"57 characters, field allows 40",Maximiliana-Josephine Alexandrina Fairweather-Saltonstall
+41,S1041,date_of_birth,transform,error,unrecognised date 'sometime in 1990',
+41,S1041,is_adult,transform,error,unrecognised date 'sometime in 1990',
+45,S1045,email,field_width,warning,52 characters may not fit visibly (about 51),priya.saltonstall-whitcombe.enrolments44@example.org
+52,S1052,email,field_width,warning,52 characters may not fit visibly (about 51),wren.underhill-thackeray.training.desk51@example.org

@@ -1,0 +1,11 @@
+{
+  "rows_considered": 39,
+  "skipped_by_filter": 21,
+  "filled": 39,
+  "rejected": 0,
+  "errors": 0,
+  "warnings": 0,
+  "issues_by_rule": {},
+  "issues_by_field": {},
+  "merged_pdf": "certificates_merged.pdf"
+}

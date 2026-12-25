@@ -1,0 +1,55 @@
+# Saltmarsh Training Co. (fictional) - enrollment form mapping
+name: enrollment
+template: ../templates/enrollment_form.pdf
+key_column: Student ID
+output_name: "enrollment_{student_id}_{last_name|slug}.pdf"
+flatten: false
+fields:
+  student_id:
+    column: Student ID
+    required: true
+    regex: 'S\d{4}'
+  full_name:
+    template: "{first_name} {last_name}"
+    transforms: [collapse_spaces, title]
+    required: true
+  date_of_birth:
+    column: DOB
+    transforms: [{date: {out: "%d/%m/%Y"}}]
+    required: true
+  email:
+    column: E-mail Address
+    transforms: [strip, lower]
+    required: true
+    regex: '[^@\s]+@[^@\s]+\.[a-z]{2,}'
+    regex_message: not a valid email address
+  phone:
+    column: Mobile No
+    transforms: [{phone: {format: "(###) ###-####"}}]
+  address:
+    template: "{street_address}\n{city}\n{postcode|upper}"
+  course:
+    column: Course
+    required: true            # allowed values are read from the PDF dropdown
+  start_date:
+    column: Start
+    transforms: [{date: {out: "%d/%m/%Y"}}]
+    required: true
+  fee_due:
+    expr: "round(num(fee_usd) * (1 - num(discount) / 100), 2)"
+    transforms: [{currency: {symbol: "$"}}]
+  delivery_mode:
+    column: Mode
+    transforms: [lower, {map: {values: {on-site: onsite, "on site": onsite, in-person: onsite}}}]
+    required: true            # allowed values are the radio export states
+  consent_terms:
+    column: Terms Accepted
+    required: true
+  consent_marketing:
+    column: Marketing Opt-in
+  needs_accessibility:
+    column: Access Needs
+  is_adult:
+    expr: "years_between(dob, start) >= 18"
+  notes:
+    column: Notes

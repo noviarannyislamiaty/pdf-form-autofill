@@ -1,0 +1,78 @@
+{
+  "enrollment_fields": 15,
+  "field_types": {
+    "text": 9,
+    "combo": 1,
+    "radio": 1,
+    "checkbox": 4
+  },
+  "automap": {
+    "suggestions": 14,
+    "agree": 11,
+    "direct_fields": 11,
+    "wrong": [],
+    "missed": []
+  },
+  "enrollment": {
+    "rows_considered": 60,
+    "skipped_by_filter": 0,
+    "filled": 48,
+    "rejected": 12,
+    "errors": 14,
+    "warnings": 2,
+    "issues_by_rule": {
+      "choice (error)": 2,
+      "field_width (warning)": 2,
+      "max_length (error)": 1,
+      "regex (error)": 2,
+      "required (error)": 3,
+      "transform (error)": 5,
+      "type (error)": 1
+    },
+    "issues_by_field": {
+      "consent_terms": 2,
+      "course": 1,
+      "date_of_birth": 2,
+      "delivery_mode": 1,
+      "email": 5,
+      "full_name": 2,
+      "is_adult": 2,
+      "phone": 1
+    },
+    "merged_pdf": "enrollment_merged.pdf"
+  },
+  "readback": {
+    "values_checked": 720,
+    "mismatches": 0
+  },
+  "certificates": {
+    "rows_considered": 39,
+    "skipped_by_filter": 21,
+    "filled": 39,
+    "rejected": 0,
+    "errors": 0,
+    "warnings": 0,
+    "issues_by_rule": {},
+    "issues_by_field": {},
+    "merged_pdf": "certificates_merged.pdf"
+  },
+  "certificate_widgets_after_flatten": 0,
+  "merged_pages": {
+    "enrollment": 48,
+    "certificates": 39
+  },
+  "overlay": {
+    "letters": 10,
+    "fit_problems": 0
+  },
+  "api": {
+    "valid_row_status": 200,
+    "valid_row_bytes": 16643,
+    "valid_row_content_type": "application/pdf",
+    "invalid_row_status": 422,
+    "invalid_row_rules": [
+      "regex"
+    ]
+  },
+  "runtime_seconds": 1.62
+}
